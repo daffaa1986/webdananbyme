@@ -1,5 +1,5 @@
 {
-    "terakhir_update": "29 Dec 2026, 15:19 WIB",
+    "terakhir_update": "29 Dec 2026, 23:39 WIB",
     "saham_bumn": [
         {
             "name": "BBRI",
@@ -13,8 +13,8 @@
         {
             "name": "BMRI",
             "ticker": "BMRI",
-            "price": "3.990",
-            "change": "+0.50%",
+            "price": "4.000",
+            "change": "+0.76%",
             "status": "naik",
             "sector": "Sektor Perbankan",
             "icon": "🏢"
@@ -22,8 +22,8 @@
         {
             "name": "BBNI",
             "ticker": "BBNI",
-            "price": "3.300",
-            "change": "+1.23%",
+            "price": "3.320",
+            "change": "+1.84%",
             "status": "naik",
             "sector": "Sektor Perbankan",
             "icon": "🏢"
@@ -42,8 +42,8 @@
         {
             "name": "BMRI",
             "ticker": "BMRI",
-            "price": "3.990",
-            "change": "+0.50%",
+            "price": "4.000",
+            "change": "+0.76%",
             "status": "naik",
             "sector": "Sektor Perbankan",
             "icon": "🏢"
@@ -51,8 +51,8 @@
         {
             "name": "BBNI",
             "ticker": "BBNI",
-            "price": "3.300",
-            "change": "+1.23%",
+            "price": "3.320",
+            "change": "+1.84%",
             "status": "naik",
             "sector": "Sektor Perbankan",
             "icon": "🏢"
@@ -60,17 +60,17 @@
         {
             "name": "BBTN",
             "ticker": "BBTN",
-            "price": "890",
-            "change": "-0.56%",
-            "status": "turun",
+            "price": "895",
+            "change": "+0.00%",
+            "status": "naik",
             "sector": "Sektor Perbankan",
             "icon": "🏢"
         },
         {
             "name": "TLKM",
             "ticker": "TLKM",
-            "price": "2.170",
-            "change": "+1.40%",
+            "price": "2.180",
+            "change": "+1.87%",
             "status": "naik",
             "sector": "Energi & Pertambangan",
             "icon": "🏢"
@@ -87,8 +87,8 @@
         {
             "name": "PTBA",
             "ticker": "PTBA",
-            "price": "2.730",
-            "change": "-5.21%",
+            "price": "2.750",
+            "change": "-4.51%",
             "status": "turun",
             "sector": "Energi & Pertambangan",
             "icon": "🏢"
@@ -96,8 +96,8 @@
         {
             "name": "TINS",
             "ticker": "TINS",
-            "price": "2.690",
-            "change": "-4.95%",
+            "price": "2.710",
+            "change": "-4.24%",
             "status": "turun",
             "sector": "Energi & Pertambangan",
             "icon": "🏢"
@@ -159,9 +159,9 @@
         {
             "name": "JSMR",
             "ticker": "JSMR",
-            "price": "2.760",
-            "change": "+0.36%",
-            "status": "naik",
+            "price": "2.740",
+            "change": "-0.36%",
+            "status": "turun",
             "sector": "Konstruksi & Infrastruktur",
             "icon": "🏢"
         },
@@ -177,8 +177,8 @@
         {
             "name": "SMBR",
             "ticker": "SMBR",
-            "price": "108",
-            "change": "-1.82%",
+            "price": "107",
+            "change": "-2.73%",
             "status": "turun",
             "sector": "Konstruksi & Infrastruktur",
             "icon": "🏢"
@@ -213,8 +213,8 @@
         {
             "name": "KAEF",
             "ticker": "KAEF",
-            "price": "328",
-            "change": "-1.20%",
+            "price": "320",
+            "change": "-3.61%",
             "status": "turun",
             "sector": "Kesehatan & Konsumsi",
             "icon": "🏢"
@@ -231,8 +231,8 @@
         {
             "name": "BRMS",
             "ticker": "BRMS",
-            "price": "212",
-            "change": "-6.19%",
+            "price": "214",
+            "change": "-5.31%",
             "status": "turun",
             "sector": "Saham Afiliasi",
             "icon": "🏢"
@@ -240,8 +240,8 @@
         {
             "name": "PPRO",
             "ticker": "PPRO",
-            "price": "12",
-            "change": "+9.09%",
+            "price": "11",
+            "change": "+0.00%",
             "status": "naik",
             "sector": "Saham Afiliasi",
             "icon": "🏢"
@@ -249,17 +249,17 @@
         {
             "name": "WEGE",
             "ticker": "WEGE",
-            "price": "26",
-            "change": "+0.00%",
-            "status": "naik",
+            "price": "25",
+            "change": "-3.85%",
+            "status": "turun",
             "sector": "Saham Afiliasi",
             "icon": "🏢"
         },
         {
             "name": "WTON",
             "ticker": "WTON",
-            "price": "58",
-            "change": "+0.00%",
+            "price": "59",
+            "change": "+1.72%",
             "status": "naik",
             "sector": "Saham Afiliasi",
             "icon": "🏢"
@@ -268,7 +268,7 @@
     "berita": [
         {
             "judul": "Intelligence Nusantara: Laporan Portofolio",
-            "tanggal": "29 Dec 2026, 15:19 WIB",
+            "tanggal": "29 Dec 2026, 23:39 WIB",
             "ringkasan": "Sistem memantau 26 aset strategis secara intensif dengan data real-time.",
             "link": "berita.html"
         }
